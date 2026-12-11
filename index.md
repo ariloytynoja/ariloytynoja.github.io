@@ -19,7 +19,7 @@ I have created analysis pipelines for whole-genome sequencing data and led bioin
 A sizeable fraction of patients with a genetic disease are left without a diagnosis in genetic analyses. Although less frequent than other mutations, the impact of TSMs is greater than that of SNVs or small indels, and their role in the unresolved patient cases should be verified. 
 We have developed professional-level applications, suitable to medical diagnostics, to identify and annotate template switch mutations (TSMs) in genome-scale data. 
 
-<img src="figs/twb.png" alt="TWB" width="1000"/>
+<img src="figs/twb.png" alt="TWB" width="900"/>
 
 Twitcher Workbench showing the inferred TSM (1), its genomic context (2) and impact on DNA folding (3).
 
