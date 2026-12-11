@@ -1,5 +1,5 @@
 
-I work on computational analysis of biological data and the development of analysis methods for such purposes. My applied research has focused on population genetics of marine organisms and mutational mechanisms in DNA replication. My best-known analysis methods are PRANK and PAGAN, programs for phylogeny-aware alignment of multiple sequences, and the publications related to them have been cited over 3,000 times.
+I work on computational analysis of biological data and the development of analysis methods for such purposes. My applied research has focused on population genetics, and mutational mechanisms in DNA replication. My best-known analysis methods are PRANK and PAGAN, programs for phylogeny-aware alignment of multiple sequences, and the publications related to them have been cited over 3,700 times.
 
 
 ### Alignment algorithms
@@ -14,3 +14,13 @@ Short-range **template switching** in DNA replication is a mutational mechanism 
 
 I have created analysis pipelines for whole-genome sequencing data and led bioinformatic analyses in various population genetic and comparative genomics projects. The two main study systems have been **pinnipeds** and **stickleback fishes**. In pinnipeds, I have been involved, e.g, in population genetic and comparative genomic studies of Saimaa ringed seals, an endangered population landlocked in a lake ([GitHub](https://github.com/ariloytynoja/saimaa-population-structure)), and the Kangia fjord ringed seals in the Arctic. Our studies on Saimaa ringed seals led them to be recognised as a species of their own ([GitHub](https://github.com/ariloytynoja/pusa_saimensis)). In sticklebacks, I have been especially interested in population genomic processes involved in adaptation and the interplay of genetic divergence through drift and intra- and interspecific gene flow. More information about these topics can be found in [pinniped publications](/publications#pinniped-population-genetics-and-speciation) and [stickleback publications](/publications#stickleback-population-genetics-and-evolutionary-mechanisms).
 
+### Latest research
+
+A sizeable fraction of patients with a genetic disease are left without a diagnosis in genetic analyses. Although less frequent than other mutations, the impact of TSMs is greater than that of SNVs or small indels, and their role in the unresolved patient cases should be verified. 
+We have developed professional-level applications, suitable to medical diagnostics, to identify and annotate template switch mutations (TSMs) in genome-scale data. 
+
+<img src="figs/twb.png" alt="TWB" width="1000"/>
+
+Twitcher Workbench showing the inferred TSM (1), its genomic context (2) and impact on DNA folding (3).
+
+**The Twitcher tools are available at [https://twitcher.it.helsinki.fi](https://twitcher.it.helsinki.fi).**
