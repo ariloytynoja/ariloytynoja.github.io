@@ -109,8 +109,8 @@ Head of Research Council of Finland project (#322681; 496,000€) in 2019-2023
 ## Teaching Merits
 20 ECTS of university pedagogy studies, University of Helsinki   
 Taught advanced courses on scientific computing  and population genomic data analysis   
-   -Introduction to Scientific Computing (2 ECTS)
-   -Population Genomic Data Analysis (5 ECTS)
+   -Introduction to Scientific Computing (2 ECTS)    
+   -Population Genomic Data Analysis (5 ECTS)    
 
 ## Societal Impact
 Popularising my research by preparing news articles and press releases for national and international distribution. Our studies on Saimaa ringed seals received visibility in Finnish media and the study on Greenlandic fjord seals was picked up by the BBC. Participated in [PNAS podcast](https://www.pnas.org/post/podcast/exploring-origins-glacial-relict-seal) and [YLE podcast (in Finnish)](https://areena.yle.fi/1-76593557) on seal studies.  
