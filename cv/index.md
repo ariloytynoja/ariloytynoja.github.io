@@ -35,7 +35,7 @@ set a publication strategy and work as a lead-author
 establish academic collaborations   
 supervise MSc students, grade theses  
 
-`2023 - 2025`
+`2024 - 2025`
 __University lecturer, Department of Organismal and Evolutionary Biology, University of Helsinki__   
 teach masters-level course in population genomic data analysis  
 develop self-learning material for masters-level course in scientific computing  
@@ -94,10 +94,10 @@ Ensembl, NCBI
 
 ## Research Output
 
-Authored in total 45 peer-reviewed publications (12,130 citations, h-index 28), e.g. in:
+Authored in total 45 peer-reviewed publications (12,460 citations, h-index 29), e.g. in:
 Science, Nature, PNAS, Current Biology, Bioinformatics, Genome Research     
 Authored four book chapters on sequence alignment and alignment methods  
-Publications on alignment programs PRANK and PAGAN cited over 3,000 times
+Publications on alignment programs PRANK and PAGAN cited over 3,700 times
 
 
 ## Supervision and Leadership
@@ -109,8 +109,8 @@ Head of Research Council of Finland project (#322681; 496,000€) in 2019-2023
 ## Teaching Merits
 20 ECTS of university pedagogy studies, University of Helsinki   
 Taught advanced courses on scientific computing  and population genomic data analysis   
-   -Scientific Computing (2 ECTS): [http://loytynojalab.biocenter.helsinki.fi/teaching/intscicom](http://loytynojalab.biocenter.helsinki.fi/teaching/intscicom/section0.html)  
-   -Population Genomics (5 ECTS): [http://loytynojalab.biocenter.helsinki.fi/teaching/popgeno](http://loytynojalab.biocenter.helsinki.fi/teaching/popgeno/)  
+   -Introduction to Scientific Computing (2 ECTS)
+   -Population Genomic Data Analysis (5 ECTS)
 
 ## Societal Impact
 Popularising my research by preparing news articles and press releases for national and international distribution. Our studies on Saimaa ringed seals received visibility in Finnish media and the study on Greenlandic fjord seals was picked up by the BBC. Participated in [PNAS podcast](https://www.pnas.org/post/podcast/exploring-origins-glacial-relict-seal) and [YLE podcast (in Finnish)](https://areena.yle.fi/1-76593557) on seal studies.  
